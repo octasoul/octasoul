@@ -12,7 +12,6 @@
 - 🔧 Android ROM Maintainer
 - 📱 Device: **Poco M2 Pro (miatoll)**
 - 🌱 Learning: **Kernel, SELinux, HALs**
-- 💬 Ask me about **AOSP builds, DT/VT, kernel issues**
 
 ---
 
